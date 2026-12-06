@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bfsi-google-sdp"
+version = "0.1.0"
+description = "Google Sensitive Data Protection route for BFSI PII synthetic substitution."
+requires-python = ">=3.10"
+dependencies = [
+  "Faker>=40.38.0",
+  "google-cloud-dlp>=3.39.0",
+  "pandas>=2.0.0",
+  "pdfplumber>=0.11.0",
+  "PyMuPDF>=1.28.0",
+]
+
+[project.scripts]
+bfsi-google-sdp = "bfsi_google_sdp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

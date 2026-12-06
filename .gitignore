@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+project-*.json
+*service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+.venv/
+.local_packages/
+out/
+build/
+__pycache__/
+*.sqlite3
